@@ -1,32 +1,41 @@
 <template>
-  <div class="container">
-  <nav>
-    <router-link to="/">เพิ่มข้อมูลสินค้า</router-link> |
-    <router-link to="/show_data">แสดงข้อมูล</router-link>
-  </nav>
-  <router-view/>
-</div>
+  <div id="app">
+    <router-view/>
+  </div>
 </template>
 
 <style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
- 
-  color: #2c3e50;
+body {
+  padding-top: 0;
 }
 
-nav {
-  padding: 30px;
+.bg-orange {
+  background: linear-gradient(135deg, #f07a4b, #ff9a6c);
 }
 
-nav a {
+.dropdown-menu {
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.dropdown-item:hover {
+  background-color: #42b983;
+  color: white;
+}
+
+.nav-item.dropdown > a {
+  cursor: pointer;
+}
+
+.nav-link.router-link-exact-active {
   font-weight: bold;
-  color: #2c3e50;
+  color: #42b983 !important;
 }
 
-nav a.router-link-exact-active {
-  color: #42b983;
+.nav-link:hover,
+.dropdown-toggle:hover {
+  font-weight: bold;
+  color: #42b983 !important;
+  transition: all 0.3s ease;
 }
 </style>
